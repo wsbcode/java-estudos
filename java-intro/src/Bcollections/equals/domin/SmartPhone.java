@@ -24,6 +24,14 @@ public class SmartPhone {
         return this.serialNumber != null ? serialNumber.hashCode() : 0;
     }
 
+    @Override
+    public String toString() {
+        return "SmartPhone{" +
+                "serialNumber='" + serialNumber + '\'' +
+                ", marca='" + marca + '\'' +
+                '}';
+    }
+
     public String getSerialNumber() {
         return serialNumber;
     }
