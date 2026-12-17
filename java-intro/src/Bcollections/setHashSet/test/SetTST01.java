@@ -18,5 +18,7 @@ public class SetTST01 {
     for (Animes anime: animes) {
         System.out.println(anime);
     }
+
+
     }
 }
